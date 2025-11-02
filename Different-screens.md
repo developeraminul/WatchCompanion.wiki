@@ -1,5 +1,3 @@
-I can't generate actual screenshots, but I'll create detailed mockups with ASCII art and descriptions that you can use for documentation. Here's comprehensive visual documentation:
-
 # Watch Companion App - Screen Mockups & Documentation
 
 ## 📱 Main Application Screens
